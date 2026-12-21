@@ -48,15 +48,17 @@ This is a portfolio project meant to get its author hired as a backend/AI engine
 
 ## Commands
 
-Run from `backend/`.
+Run from `backend/`, except `docker compose`, which runs from the repo root.
 
 | Task | Command |
 |---|---|
+| Start PostgreSQL | `docker compose up -d db` |
 | Install dependencies | `uv sync` |
+| Apply migrations | `uv run alembic upgrade head` |
 | Run dev server | `uv run fastapi dev` |
 | Run tests | `uv run pytest` |
 | Format | `uv run ruff format .` |
 | Lint (auto-fix what it can) | `uv run ruff check --fix .` |
-| New migration | `uv run alembic revision --autogenerate -m "..."` (not set up yet) |
+| New migration | `uv run alembic revision --autogenerate -m "..."` |
 
 Update this table when the tooling changes, and remove "not set up yet" once a command works.

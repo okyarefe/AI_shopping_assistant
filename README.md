@@ -108,7 +108,7 @@ during every chat request.
 | Backend | Python, FastAPI |
 | Database | PostgreSQL |
 | Vector search | pgvector |
-| ORM and migrations | SQLAlchemy, Alembic |
+| ORM and migrations | SQLModel (built on SQLAlchemy), Alembic |
 | LLM | OpenAI or another LLM provider |
 | Embeddings | Embedding model provider |
 | Background jobs | Redis and a worker framework |
