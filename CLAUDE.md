@@ -53,7 +53,7 @@ Run from `backend/`.
 | Task | Command |
 |---|---|
 | Install dependencies | `uv sync` |
-| Run dev server | `uv run fastapi dev src/backend/app/__init__.py` |
+| Run dev server | `uv run fastapi dev` |
 | Run tests | `uv run pytest` |
 | Format | `uv run ruff format .` |
 | Lint (auto-fix what it can) | `uv run ruff check --fix .` |

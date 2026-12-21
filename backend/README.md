@@ -18,7 +18,7 @@ uv sync
 ## Run the dev server
 
 ```bash
-uv run fastapi dev src/backend/app/__init__.py
+uv run fastapi dev
 ```
 
 The API runs at http://127.0.0.1:8000, and the interactive docs are at http://127.0.0.1:8000/docs.
