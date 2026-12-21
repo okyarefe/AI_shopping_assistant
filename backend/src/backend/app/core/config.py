@@ -1,6 +1,7 @@
 from functools import lru_cache
 from typing import Literal
 
+from pydantic import PostgresDsn
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -11,6 +12,7 @@ class Settings(BaseSettings):
 
     app_name: str = "AI Shopping Assistant"
     environment: Literal["local", "test", "production"] = "local"
+    database_url: PostgresDsn
 
 
 @lru_cache

@@ -24,6 +24,7 @@ Settings are read from environment variables, and from `backend/.env` if it exis
 |---|---|---|
 | `APP_NAME` | `AI Shopping Assistant` | Name shown in the API docs |
 | `ENVIRONMENT` | `local` | One of `local`, `test`, `production` |
+| `DATABASE_URL` | required | PostgreSQL connection URL, e.g. `postgresql+psycopg://shop:shop@localhost:5432/shop` |
 
 ## Run the dev server
 
