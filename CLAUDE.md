@@ -10,6 +10,7 @@ This is a portfolio project meant to get its author hired as a backend/AI engine
 
 - The author is a JavaScript full-stack developer learning Python and FastAPI. When introducing a Python concept or tool, name its closest Node.js equivalent in one line (Pydantic ≈ Zod, Alembic ≈ Prisma migrate, pytest ≈ Jest).
 - Explain the why behind decisions; the author will have to defend them in interviews.
+- Before changing any file, explain the plan and show the exact files or diffs, then wait for the author's approval.
 
 ## Engineering rules
 
@@ -53,8 +54,9 @@ Run from `backend/`.
 |---|---|
 | Install dependencies | `uv sync` |
 | Run dev server | `uv run fastapi dev src/backend/app/__init__.py` |
-| Run tests | `uv run pytest` (not set up yet) |
-| Format / lint | `uv run ruff format .` / `uv run ruff check .` (not set up yet) |
+| Run tests | `uv run pytest` |
+| Format | `uv run ruff format .` |
+| Lint (auto-fix what it can) | `uv run ruff check --fix .` |
 | New migration | `uv run alembic revision --autogenerate -m "..."` (not set up yet) |
 
 Update this table when the tooling changes, and remove "not set up yet" once a command works.

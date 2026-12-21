@@ -14,3 +14,26 @@ dependencies = [
 [build-system]
 requires = ["uv_build>=0.13.7,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = [
+    "E", "W",   # pycodestyle: basic style errors
+    "F",        # pyflakes: unused imports/variables, undefined names
+    "I",        # isort: sorted imports
+    "B",        # bugbear: likely bugs (mutable default args, etc.)
+    "UP",       # pyupgrade: modern syntax for Python 3.12
+    "SIM",      # simplify: needlessly complex code
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
