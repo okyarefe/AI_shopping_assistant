@@ -44,3 +44,6 @@ addopts = "-ra --strict-markers"
 
 [tool.fastapi]
 entrypoint = "backend.app.main:app"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/conftest.py" = ["E402"]   # imports must come after setting DATABASE_URL
