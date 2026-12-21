@@ -13,7 +13,17 @@ Run from this directory:
 
 ```bash
 uv sync
+cp .env.example .env
 ```
+
+## Configuration
+
+Settings are read from environment variables, and from `backend/.env` if it exists. Real environment variables take priority over `.env`. Each service keeps its own `.env`, so backend secrets never share a file with the frontend.
+
+| Variable | Default | Description |
+|---|---|---|
+| `APP_NAME` | `AI Shopping Assistant` | Name shown in the API docs |
+| `ENVIRONMENT` | `local` | One of `local`, `test`, `production` |
 
 ## Run the dev server
 
